@@ -1,0 +1,44 @@
+{
+  "statement": "The AI infrastructure buildout is a multi-decade capital cycle analogous to the railroad/electrification eras. Winners are picks-and-shovels companies that capture value regardless of which AI applications win.",
+  "pillars": {
+    "compute": {
+      "label": "Compute Layer",
+      "queries": [
+        "nvidia earnings capex guidance",
+        "hyperscaler GPU demand 2026",
+        "AI accelerator supply chain"
+      ]
+    },
+    "manufacturing": {
+      "label": "Manufacturing Layer",
+      "queries": [
+        "TSMC fab expansion",
+        "ASML EUV shipments",
+        "semiconductor capex 2026"
+      ]
+    },
+    "enablement": {
+      "label": "Enablement Layer",
+      "queries": [
+        "AI software platform adoption enterprise",
+        "cloud AI revenue growth"
+      ]
+    },
+    "quantum": {
+      "label": "Quantum Speculative Sleeve",
+      "queries": [
+        "IonQ gate-based quantum computing",
+        "D-Wave Quantum QBTS commercial milestones",
+        "quantum computing milestones 2026"
+      ]
+    },
+    "materials": {
+      "label": "Materials / Commodities",
+      "queries": ["copper demand AI data centers", "rare earth supply chain AI"]
+    },
+    "legacy-hedge": {
+      "label": "Legacy Hedge",
+      "queries": ["Boeing defense contracts 2026", "aerospace defense spending"]
+    }
+  }
+}

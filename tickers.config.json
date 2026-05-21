@@ -1,0 +1,20 @@
+{
+  "holdings": [
+    { "ticker": "NVDA", "pillar": "compute", "cost_basis": null },
+    { "ticker": "BA", "pillar": "legacy-hedge", "cost_basis": null }
+  ],
+  "watchlist": [
+    { "ticker": "GOOGL", "pillar": "enablement" },
+    { "ticker": "META", "pillar": "enablement" },
+    { "ticker": "TSM", "pillar": "manufacturing" },
+    { "ticker": "ASML", "pillar": "manufacturing" },
+    { "ticker": "AVGO", "pillar": "compute" },
+    { "ticker": "CRWV", "pillar": "compute" },
+    { "ticker": "MU", "pillar": "compute" },
+    { "ticker": "DELL", "pillar": "enablement" },
+    { "ticker": "ORCL", "pillar": "enablement" },
+    { "ticker": "IONQ", "pillar": "quantum" },
+    { "ticker": "QBTS", "pillar": "quantum" },
+    { "ticker": "CPER", "pillar": "materials" }
+  ]
+}
